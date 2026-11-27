@@ -6,6 +6,7 @@ import { readFileSync } from "node:fs";
 import { openViewWindow } from "./view-window.mjs";
 
 const manifest = JSON.parse(readFileSync(new URL("../../plugin.json", import.meta.url), "utf8"));
+const settingsOf = (m) => Object.fromEntries(m.settings.flatMap((p) => p.sections.flatMap((s) => s.items)).filter((i) => i.key !== undefined).map((i) => [i.key, i]));
 const diagnostics = JSON.parse(readFileSync(new URL("../../diagnostics.json", import.meta.url), "utf8"));
 
 /** The page module of the terminal view, which the application serves as ui/terminal.html. */
@@ -27,7 +28,7 @@ const LOG_LEVELS = { lifecycle: "trace", input: "trace", call: "trace", io: "tra
 
 /** The settings of the plugin with their defaults, and the shell of the session. */
 const settingsValues = () => ({
-  ...Object.fromEntries(Object.entries(manifest.settings).map(([key, { default: value }]) => [key, value])),
+  ...Object.fromEntries(Object.entries(settingsOf(manifest)).map(([key, { default: value }]) => [key, value])),
   shell: "/bin/sh",
 });
 

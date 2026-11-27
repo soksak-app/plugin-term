@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P184: The settings of `plugin.json` are pages with sections and items (core F1250): the cursor, clipboard, font, tab, scrollbar and padding settings are the items of the page `terminal`, and the stored keys are unchanged.
 - P183: The version is 0.0.19 with the alacritty sidecar 0.0.13.
 - P181: The version is 0.0.17: `engines.soksak` `^0.0.45` and the window-check of core release v0.0.45.
 - P182: The version is 0.0.18: `engines.soksak` `^0.0.46`, the window-check of core release v0.0.46, and the sidecar range `^0.0.10`.

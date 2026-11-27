@@ -7,6 +7,7 @@ import { arrangement } from "./fixtures/plugin-api/arrange.mjs";
 import { exposure, openTerminal, regionInput, sidecarSends, sidecarState } from "./fixtures/terminal-view.mjs";
 
 const terminalManifest = JSON.parse(readFileSync(new URL("../plugin.json", import.meta.url), "utf8"));
+const settingsOf = (m) => Object.fromEntries(m.settings.flatMap((p) => p.sections.flatMap((s) => s.items)).filter((i) => i.key !== undefined).map((i) => [i.key, i]));
 const SCREEN_MESSAGES = JSON.parse(readFileSync(new URL("./fixtures/screen-message.json", import.meta.url), "utf8"));
 const SCREEN_MESSAGE = SCREEN_MESSAGES.vectors[0];
 // The input screen of the screen hash case screen.message.frame-preedit, as the sidecar sends it.
@@ -1023,7 +1024,7 @@ const inputEvent = (actions = [], preedit = inputPreedit(), fields = {}) => ({
 
 // Tests without explicit settings use the manifest defaults and /bin/sh.
 const SHELL_SETTINGS = {
-  read: () => ({ ...Object.fromEntries(Object.entries(terminalManifest.settings).map(([key, { default: value }]) => [key, value])),
+  read: () => ({ ...Object.fromEntries(Object.entries(settingsOf(terminalManifest)).map(([key, { default: value }]) => [key, value])),
     shell: "/bin/sh" }),
   on: () => () => {},
 };
@@ -2263,7 +2264,7 @@ test("a program clipboard store under the default setting writes the clipboard a
   await outcomes.until(() => outcomes.length === 1);
   assert.deepEqual(outcomes, [["write", "program copy"]]);
   assert.equal(fakeExpose.getStatus("term.session").readFn().error, undefined);
-  assert.equal(terminalManifest.settings["clipboard.program"].default, "write");
+  assert.equal(settingsOf(terminalManifest)["clipboard.program"].default, "write");
 });
 
 test("a program clipboard store refused by the deny setting is recorded and shows no error (P40)", { timeout: 10000 }, async () => {

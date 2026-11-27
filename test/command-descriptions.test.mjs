@@ -64,8 +64,8 @@ test("term.screen.scroll.read states the read mode Program scroll and declares b
   assert.deepEqual(params(scroll), { by: { type: "integer" } });
   // The schema form of a manifest has no required list and no bounds, so the description states them.
   assert.match(scroll.description, /by is required, an integer from -1000 to 1000 other than 0/, scroll.description);
-  const quiet = manifest.settings.scrollReadQuiet;
-  assert.deepEqual({ type: quiet.type, default: quiet.default, minimum: quiet.minimum, maximum: quiet.maximum },
-    { type: "integer", default: 6, minimum: 1, maximum: 120 });
+  const quiet = manifest.settings.flatMap((page) => page.sections.flatMap((section) => section.items)).find((item) => item.key === "scrollReadQuiet");
+  assert.deepEqual({ component: quiet.component, default: quiet.default, min: quiet.min, max: quiet.max },
+    { component: "Number", default: 6, min: 1, max: 120 });
   assert.match(command("term.screen.rows").description, /term\.screen\.scroll\.read/);
 });

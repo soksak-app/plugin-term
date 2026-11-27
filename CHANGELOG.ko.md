@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P184: `plugin.json`의 settings는 section과 item을 가진 page 선언이다 (core F1250). 커서, 클립보드, 글꼴, 탭, 스크롤바, 여백 설정은 page `terminal`의 item이며, 저장 key는 그대로다.
 - P183: version은 0.0.19이고 alacritty sidecar 0.0.13을 요구한다.
 - P181: 버전이 0.0.17이다. `engines.soksak` `^0.0.45`와 core release v0.0.45의 window-check.
 - P182: 버전은 0.0.18이다. `engines.soksak` `^0.0.46`, core release v0.0.46의 window-check, sidecar 범위 `^0.0.10`.
