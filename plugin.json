@@ -48,15 +48,15 @@
               "values": [
                 {
                   "value": "block",
-                  "label": "block"
+                  "label": "칸 전체"
                 },
                 {
                   "value": "underline",
-                  "label": "underline"
+                  "label": "밑줄"
                 },
                 {
                   "value": "beam",
-                  "label": "beam"
+                  "label": "세로 막대"
                 }
               ]
             },
@@ -146,15 +146,15 @@
               "values": [
                 {
                   "value": "deny",
-                  "label": "deny"
+                  "label": "둘 다 막는다"
                 },
                 {
                   "value": "write",
-                  "label": "write"
+                  "label": "쓰기만 허용"
                 },
                 {
                   "value": "allow",
-                  "label": "allow"
+                  "label": "둘 다 허용"
                 }
               ]
             }
@@ -272,11 +272,11 @@
               "values": [
                 {
                   "value": "rounded",
-                  "label": "rounded"
+                  "label": "둥근 끝"
                 },
                 {
                   "value": "square",
-                  "label": "square"
+                  "label": "각진 끝"
                 }
               ]
             }
