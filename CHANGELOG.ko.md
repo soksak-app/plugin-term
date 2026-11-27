@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P184: `cursor.unfocused`, `notifications`, `title`의 값 중 설명이 이름 붙인 값은 그 label을 쓴다.
 - P184: `cursor.shape`, `clipboard.program`, `scrollbar.shape`의 값은 설명이 이름 붙인 label을 쓴다.
 - P184: `plugin.json`의 settings는 section과 item을 가진 page 선언이다 (core F1250). 커서, 클립보드, 글꼴, 탭, 스크롤바, 여백 설정은 page `terminal`의 item이며, 저장 key는 그대로다.
 - P183: version은 0.0.19이고 alacritty sidecar 0.0.13을 요구한다.

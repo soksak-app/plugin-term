@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P184: The values of `cursor.unfocused`, `notifications` and `title` that their descriptions name carry those labels.
 - P184: The values of `cursor.shape`, `clipboard.program` and `scrollbar.shape` carry the labels that their descriptions name.
 - P184: The settings of `plugin.json` are pages with sections and items (core F1250): the cursor, clipboard, font, tab, scrollbar and padding settings are the items of the page `terminal`, and the stored keys are unchanged.
 - P183: The version is 0.0.19 with the alacritty sidecar 0.0.13.

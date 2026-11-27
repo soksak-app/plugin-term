@@ -111,19 +111,19 @@
               "values": [
                 {
                   "value": "hollow",
-                  "label": "hollow"
+                  "label": "빈 네모"
                 },
                 {
                   "value": "solid",
-                  "label": "solid"
+                  "label": "채운 네모"
                 },
                 {
                   "value": "underline",
-                  "label": "underline"
+                  "label": "밑줄"
                 },
                 {
                   "value": "beam",
-                  "label": "beam"
+                  "label": "세로 막대"
                 },
                 {
                   "value": "unchanged",
@@ -197,7 +197,7 @@
               "values": [
                 {
                   "value": "program",
-                  "label": "program"
+                  "label": "프로그램이 보낸 제목"
                 },
                 {
                   "value": "name",
@@ -218,7 +218,7 @@
                 },
                 {
                   "value": "system",
-                  "label": "system"
+                  "label": "운영체제 알림 센터"
                 }
               ]
             }
