@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P186: The version is 0.0.20, which releases the `maker` field of `plugin.json` for the registry format 4 build, which reads it from the newest listed version.
 - P185: The package.json repository field is https://github.com/soksak-app/plugin-term, the form that the registry requires.
 
 - F1250-6: `plugin.json` declares `maker` as `soksak`, the publisher of the release organisation.
