@@ -4,6 +4,8 @@
 
 ## Unreleased
 
+- P185: package.json의 repository 필드는 registry가 요구하는 https://github.com/soksak-app/plugin-term 형식이다.
+
 - F1250-6: `plugin.json`이 `maker`를 `soksak`으로 선언한다. 배포 조직의 publisher다.
 - P184: `cursor.unfocused`, `notifications`, `title`의 값 중 설명이 이름 붙인 값은 그 label을 쓴다.
 - P184: `cursor.shape`, `clipboard.program`, `scrollbar.shape`의 값은 설명이 이름 붙인 label을 쓴다.

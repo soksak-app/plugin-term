@@ -4,6 +4,8 @@
 
 ## Unreleased
 
+- P185: The package.json repository field is https://github.com/soksak-app/plugin-term, the form that the registry requires.
+
 - F1250-6: `plugin.json` declares `maker` as `soksak`, the publisher of the release organisation.
 - P184: The values of `cursor.unfocused`, `notifications` and `title` that their descriptions name carry those labels.
 - P184: The values of `cursor.shape`, `clipboard.program` and `scrollbar.shape` carry the labels that their descriptions name.
