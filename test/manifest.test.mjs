@@ -109,6 +109,12 @@ test("the terminal exposes its session, input, preedit, paste, file drop, proces
   assert.deepEqual(names("element"), ["term.scrollbar", "term.scrollbar.thumb", "term.view"]);
 });
 
+// core docs/spec/exposure.md: `activity: true` marks the status whose value is the activity of its surface (P46-1).
+test("the status term.activity is marked as the activity of the surface (P46-1)", () => {
+  const entry = manifest.exposes.status.find((item) => item.name === "term.activity");
+  assert.equal(entry.activity, true);
+});
+
 // A schema of an exposure entry is the JSON Schema subset of core docs/spec/exposure.md (entry fields): the keywords type,
 // properties, items and enum; the reader of core refuses the manifest at install for any other keyword.
 test("the schemas of the exposure entries use only the keywords that core reads (P51)", () => {
