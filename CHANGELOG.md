@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P188: `engines.soksak` is `^0.0.61`, the first core release that reads `maker`, and the core version test and the compatibility documents name it.
 - P187: `@soksak/window-check` comes from core v0.0.61, the release that the `engines.soksak` range names.
 - P46-1: The status `term.activity` declares `activity: true`, which core `docs/spec/exposure.md` defines for the activity of a surface.
 - P186: The version is 0.0.20, which releases the `maker` field of `plugin.json` for the registry format 4 build, which reads it from the newest listed version.
