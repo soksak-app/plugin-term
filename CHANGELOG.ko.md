@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P186: version 0.0.20가 릴리즈됐다.
 - P188: `engines.soksak`은 `maker`를 읽는 첫 core release인 `^0.0.61`이고, core version 시험과 호환 문서가 이를 가리킨다.
 - P187: `@soksak/window-check`는 `engines.soksak` 범위가 가리키는 core v0.0.61에서 온다.
 - P46-1: status `term.activity`가 `activity: true`를 선언한다. core `docs/spec/exposure.md`가 surface의 activity로 정한 선언이다.
