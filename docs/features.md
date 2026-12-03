@@ -1,5 +1,6 @@
 # Features
 
+- [o] P187 — P1: `@soksak/window-check` comes from a core release in the `engines.soksak` range `^0.0.61` (core docs/spec/plugins.md). Input: `package.json` named an earlier core release of it. Expected: it is the release file of core v0.0.61, and the lockfile follows it. `pnpm-workspace.yaml` declares that the install script of `koffi`, a dependency of that release, does not run, as in the other plugin repositories. Result: `make test` (456 tests) and `make check` pass.
 - [~] P186 — P1: Release the `maker` field of `plugin.json` as version 0.0.20, which the registry format 4 build reads from the newest listed version. Remains: the push to main and the release run.
 - [o] P185 — P1: The package.json repository field names the repository by its https address, https://github.com/soksak-app/plugin-term, the form that the registry requires. Input: the field held the npm form git+https://github.com/soksak-app/plugin-term.git. Behavior: the field holds https://github.com/soksak-app/plugin-term. Verified: make check passes.
 - [o] F1250-6 — P1, follows core F1250: `plugin.json` declares the publisher `maker` as `soksak`, which the core plugin reader requires. Red: the `validateManifest` of the current core refused the manifest of HEAD with `plugin term: maker is required`. Green: the converted manifest passes `validateManifest`.

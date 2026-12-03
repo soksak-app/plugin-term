@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P187: `@soksak/window-check`는 `engines.soksak` 범위가 가리키는 core v0.0.61에서 온다.
 - P46-1: status `term.activity`가 `activity: true`를 선언한다. core `docs/spec/exposure.md`가 surface의 activity로 정한 선언이다.
 - P186: version은 0.0.20이고, registry format 4 build가 목록에 오른 최신 version에서 읽는 `plugin.json`의 `maker` 필드를 release한다.
 - P185: package.json의 repository 필드는 registry가 요구하는 https://github.com/soksak-app/plugin-term 형식이다.
