@@ -19,3 +19,7 @@ make install-hooks                                  # once after cloning: check 
 The window checks are described in [docs/operations/window-checks.md](docs/operations/window-checks.md).
 
 The checklist is [docs/features.md](docs/features.md).
+
+## Release
+
+A push to `main` and a pull request run the checks of `.github/workflows/ci.yml`, and a push releases nothing. A person starts a release after verifying it locally with `gh workflow run release.yml -R soksak-app/plugin-term --ref main`; the run runs the same checks, and the release gate of the kit releases the version that `package.json` declares only when the remote has no tag of it.

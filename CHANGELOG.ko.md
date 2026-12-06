@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P189: main push는 검사만 실행한다. 사람이 `gh workflow run release.yml -R soksak-app/plugin-term --ref main`으로 release를 시작한다.
 - P186: version 0.0.20가 릴리즈됐다.
 - P188: `engines.soksak`은 `maker`를 읽는 첫 core release인 `^0.0.61`이고, core version 시험과 호환 문서가 이를 가리킨다.
 - P187: `@soksak/window-check`는 `engines.soksak` 범위가 가리키는 core v0.0.61에서 온다.

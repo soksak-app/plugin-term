@@ -4,6 +4,7 @@
 
 ## Unreleased
 
+- P189: A push to main runs only the checks; a person starts a release with `gh workflow run release.yml -R soksak-app/plugin-term --ref main`.
 - P186: Version 0.0.20 is released.
 - P188: `engines.soksak` is `^0.0.61`, the first core release that reads `maker`, and the core version test and the compatibility documents name it.
 - P187: `@soksak/window-check` comes from core v0.0.61, the release that the `engines.soksak` range names.
